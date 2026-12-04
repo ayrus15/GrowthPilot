@@ -1,0 +1,39 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #0b1020; color: #eef2ff; font-family: Arial, Helvetica, sans-serif; }
+button, input { font: inherit; }
+.shell { max-width: 1120px; margin: 0 auto; padding: 48px 24px 80px; }
+.topbar { display:flex; justify-content:space-between; align-items:center; margin-bottom:64px; }
+.brand { font-size:20px; font-weight:750; letter-spacing:-.6px; }
+.pill { border:1px solid #334155; border-radius:999px; padding:8px 12px; color:#a5b4fc; font-size:12px; }
+.hero { max-width:760px; margin-bottom:36px; }
+.eyebrow { color:#8b9cf7; text-transform:uppercase; letter-spacing:2px; font-size:11px; font-weight:700; }
+h1 { font-size:clamp(38px,6vw,64px); line-height:1.02; letter-spacing:-2.8px; margin:16px 0; }
+.sub { color:#9ca8c2; font-size:17px; line-height:1.7; }
+.panel { background:#111a2e; border:1px solid #26344e; border-radius:18px; padding:24px; box-shadow:0 24px 80px #0003; }
+.auth-panel { margin-bottom: 28px; }
+.formgrid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.field { display:flex; flex-direction:column; gap:8px; }
+.field.full { grid-column:1/-1; }
+label { color:#cbd5e1; font-size:13px; }
+input { width:100%; border:1px solid #334155; background:#0b1325; color:#f8fafc; padding:14px; border-radius:10px; outline:none; }
+input:focus { border-color:#818cf8; }
+button { border:0; background:#818cf8; color:#0b1020; font-weight:750; padding:14px 18px; border-radius:10px; cursor:pointer; }
+button:disabled { opacity:.55; cursor:wait; }
+.actions { display:flex; align-items:center; gap:14px; margin-top:20px; }
+.note { color:#8290aa; font-size:12px; }
+.error { color:#fda4af; margin-top:16px; }
+.report { margin-top:28px; }
+.workflow { margin-top: 28px; }
+.workflow h2 { margin: 8px 0; }
+.workflow input { max-width: 320px; }
+.task-actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+.task-actions button { padding:9px 12px; font-size:12px; }
+.cards { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:18px 0; }
+.metric { background:#0b1325; border:1px solid #26344e; border-radius:12px; padding:16px; }
+.metric strong { display:block; font-size:22px; margin-bottom:5px; }
+.metric span { color:#93a1bb; font-size:12px; }
+.finding { border-top:1px solid #26344e; padding:18px 0; }
+.finding h3 { margin:8px 0; font-size:16px; }
+.finding p { color:#aab6cc; line-height:1.6; font-size:14px; }
+.priority { font-size:10px; text-transform:uppercase; letter-spacing:1px; color:#fbbf24; }
+@media(max-width:700px){.formgrid,.cards{grid-template-columns:1fr}.topbar{margin-bottom:42px}.shell{padding:28px 16px 60px}}
