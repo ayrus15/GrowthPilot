@@ -1,5 +1,12 @@
+import sys
+from pathlib import Path
+
 from alembic import context
 from sqlalchemy import engine_from_config, pool
+
+# Alembic executes this file from its own script location in CI, so make the
+# backend package root available before importing application modules.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from app.config import settings
 from app.db import Base
